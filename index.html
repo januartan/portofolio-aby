@@ -1,50 +1,274 @@
-<!doctype html>
+<!DOCTYPE html>
+
 <html lang="id">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#0a1020">
-  <meta name="description" content="Portofolio Aby Januarta Nurdianto — mahasiswa Teknologi Informasi yang mengembangkan proyek web, Flutter, Python dan AI.">
-  <title>Aby Januarta — Developer Portfolio</title>
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="style.css">
-  <script src="script.js" defer></script>
-</head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1" name="viewport"/>
+<meta content="#0a1020" name="theme-color"/>
+<meta content="Portofolio Aby Januarta Nurdianto — mahasiswa Teknologi Informasi yang mengembangkan proyek web, Flutter, Python dan AI." name="description"/>
+<title>Aby Januarta - Developer Portfolio | V2.3</title>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&amp;family=Space+Grotesk:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<style>:root{--bg:#080e1b;--panel:#111b2e;--panel2:#151f34;--line:#293449;--text:#f1f5ff;--muted:#9daac3;--accent:#77efba;--purple:#a69bff}*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--text);font-family:'DM Sans',sans-serif;line-height:1.65;overflow-x:hidden}a{color:inherit;text-decoration:none}button{font:inherit}::selection{background:var(--accent);color:var(--bg)}.container{width:min(1140px,calc(100% - 44px));margin:auto}.glow{position:absolute;pointer-events:none;filter:blur(85px);border-radius:50%;opacity:.22}.glow-one{top:20px;right:-180px;width:580px;height:580px;background:#364ba5}.glow-two{top:470px;left:-200px;width:430px;height:430px;background:#14856c}.site-header{position:sticky;top:0;z-index:10;background:#080e1bdc;backdrop-filter:blur(16px);border-bottom:1px solid #ffffff10}.nav{height:77px;display:flex;align-items:center;justify-content:space-between}.brand{display:flex;align-items:center;gap:13px;font:700 13px 'Space Grotesk',sans-serif;letter-spacing:2px}.brand-mark{font-size:30px;letter-spacing:-3px}.brand-mark span{color:var(--accent)}.nav-links{display:flex;align-items:center;gap:30px}.nav-links a{color:#c4cde0;font-size:13px;font-weight:600;transition:color .2s}.nav-links a:hover{color:var(--accent)}.nav-links .nav-contact{border:1px solid #5f718a;padding:9px 17px;border-radius:8px;color:var(--text)}.menu-toggle{display:none;background:none;border:0;color:white;font-size:26px;cursor:pointer}.skip-link{position:absolute;top:-60px;left:10px;background:white;color:black;padding:10px;z-index:100}.skip-link:focus{top:10px}.hero{min-height:675px;display:grid;grid-template-columns:1.1fr .9fr;align-items:center;gap:40px;padding-top:70px;padding-bottom:95px;position:relative}.eyebrow,.section-kicker{color:var(--accent);font:700 12px 'Space Grotesk',sans-serif;letter-spacing:2px}.eyebrow{display:inline-flex;align-items:center;gap:10px;padding:9px 12px;border:1px solid #2b6257;background:#15332873;border-radius:100px;letter-spacing:1px;font-size:10px}.status-dot{width:7px;height:7px;border-radius:50%;background:var(--accent);box-shadow:0 0 12px var(--accent)}.hero-overline{margin:24px 0 8px;color:#c6d1e6;font-weight:600}.hero h1,h2,h3{font-family:'Space Grotesk',sans-serif;line-height:1.12;letter-spacing:-1.7px}.hero h1{font-size:clamp(46px,5.2vw,78px);margin:0 0 24px}.hero h1 em,.contact-inner h2 em{font-style:normal;color:var(--accent)}.hero-description{max-width:575px;color:var(--muted);font-size:16px}.hero-description strong{color:#e9f2ff;font-weight:600}.hero-actions{display:flex;gap:13px;margin-top:29px;flex-wrap:wrap}.btn{padding:14px 23px;display:inline-flex;align-items:center;gap:23px;border-radius:10px;font-size:14px;font-weight:700;transition:transform .2s,background .2s}.btn:hover{transform:translateY(-3px)}.btn-primary{background:var(--accent);color:#062118}.btn-ghost{border:1px solid #42506b;background:#141f31}.hero-meta{display:flex;align-items:center;gap:22px;color:var(--muted);font-size:12px;margin-top:44px}.hero-meta strong{color:#fff;font:700 23px 'Space Grotesk'}.line-divider{height:28px;width:1px;background:var(--line)}.hero-art{position:relative;min-height:470px;display:grid;place-items:center}.portrait-frame{width:min(350px,80%);height:420px;position:relative;z-index:2;border:1px solid #647ea2;border-radius:180px 180px 25px 25px;background:linear-gradient(145deg,#294968,#101d32);overflow:hidden;box-shadow:25px 25px 0 #18314970}.portrait-frame img{width:100%;height:100%;object-fit:cover;object-position:center top}.fallback-initials{display:none;position:absolute;inset:0;place-items:center;font:700 110px 'Space Grotesk';color:var(--accent)}.portrait-fallback .fallback-initials{display:grid}.floating-label{position:absolute;z-index:3;bottom:35px;left:0;background:#192640;border:1px solid #3b4c6c;border-radius:12px;padding:13px 20px;transform:rotate(-5deg);font:700 16px 'Space Grotesk';box-shadow:0 15px 40px #0007}.floating-label span{display:block;font:500 11px 'DM Sans';color:var(--muted)}.orbit{position:absolute;border:1px dashed #48647a;border-radius:50%}.orbit-a{width:420px;height:420px;transform:rotate(-25deg)}.orbit-b{width:490px;height:300px;transform:rotate(32deg)}.section{padding-top:102px;padding-bottom:102px;scroll-margin-top:76px}.about-section{border-top:1px solid var(--line)}.about-layout{display:grid;grid-template-columns:1fr 1fr;gap:90px;margin-top:25px}h2{font-size:clamp(32px,3.9vw,49px);margin:0}h2 span{color:#8697b3}.about-text p,.section-intro{color:var(--muted);margin-top:0;font-size:15px}.mini-tags{display:flex;gap:10px;flex-wrap:wrap;margin-top:25px}.mini-tags span{font-size:11px;color:#c6d5e4;padding:9px 12px;border:1px solid var(--line);border-radius:7px}.projects-section{background:#0c1425;border-block:1px solid var(--line)}.section-title-row{display:flex;justify-content:space-between;gap:30px;align-items:end;margin:25px 0 32px}.section-title-row .section-intro{max-width:650px;margin:14px 0 0}.project-count{color:#8c99b0;font:700 12px 'Space Grotesk';white-space:nowrap}.filter-row{display:flex;gap:10px;flex-wrap:wrap;margin-bottom:25px}.filter{border:1px solid #354158;background:#141e30;color:#aebad0;border-radius:30px;padding:9px 16px;cursor:pointer;font-size:12px;font-weight:700}.filter:hover,.filter.active{background:var(--accent);color:#0c211b;border-color:var(--accent)}.project-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:21px}.project-card{min-width:0;border:1px solid #2e3b51;background:#111c2e;border-radius:16px;overflow:hidden;transition:transform .2s,border-color .2s}.project-card:hover{transform:translateY(-5px);border-color:#789bb3}.project-card[hidden]{display:none}.project-card.featured{grid-column:span 2;display:grid;grid-template-columns:48% 52%}.project-card.featured[hidden]{display:none}.project-visual{height:186px;padding:21px;display:flex;flex-direction:column;justify-content:space-between;position:relative;overflow:hidden}.featured .project-visual{height:100%;min-height:322px}.visual-caption,.visual-bottom{font:700 10px 'Space Grotesk';letter-spacing:2px;z-index:1}.visual-bottom{opacity:.7}.visual-icon{text-align:center;font:700 87px 'Space Grotesk';line-height:1;transform:rotate(-8deg);text-shadow:0 12px 35px #0005}.visual-ai{background:radial-gradient(circle at 50% 65%,#5260c3,#151d48 58%,#111b36)}.visual-big{font:700 125px 'Space Grotesk';letter-spacing:-15px;text-align:center}.visual-big span{color:var(--accent);font-size:70px;vertical-align:top;letter-spacing:0}.visual-green{background:radial-gradient(circle,#2f916f,#113d40)}.visual-purple{background:radial-gradient(circle,#6757b0,#2a1e58)}.visual-blue{background:radial-gradient(circle,#4169ac,#102e5d)}.visual-amber{background:radial-gradient(circle,#ad7a46,#61402d)}.visual-pink{background:radial-gradient(circle,#9c4779,#46244b)}.project-content{padding:23px;display:flex;flex-direction:column;align-items:flex-start}.featured .project-content{padding:30px}.project-head{display:flex;align-items:center;gap:10px;flex-wrap:wrap}.tag{font:700 10px 'Space Grotesk';color:var(--accent);letter-spacing:1px}.project-status{font-size:10px;color:#f1d79f}.project-status.neutral{color:#b0bdd2}.project-content h3{margin:18px 0 8px;font-size:25px}.project-content p{margin:0 0 20px;color:#aab6cc;font-size:13px;flex:1}.tech-stack{display:flex;flex-wrap:wrap;gap:7px;margin-bottom:18px}.tech-stack span,.skill-tags span{border:1px solid #3a4860;background:#1c2a40;border-radius:5px;padding:5px 8px;color:#cad6e8;font-size:10px}.project-link{color:var(--accent);font-size:12px;font-weight:700}.project-link:hover{text-decoration:underline}.muted-link{font-size:12px;color:#8e9db3}.skills-layout{display:grid;grid-template-columns:1fr 1fr;gap:85px;margin-top:25px}.skills-layout .section-intro{margin-top:20px}.skill-groups{display:grid;gap:25px}.skill-group{border-bottom:1px solid var(--line);padding-bottom:20px}.skill-group h3{font-size:17px;letter-spacing:0;margin:0 0 14px}.skill-tags{display:flex;flex-wrap:wrap;gap:9px}.skill-tags span{font-size:12px;padding:8px 11px}.education{border-top:1px solid var(--line)}.education-item{border-left:1px solid #416357;margin:30px 0 0 8px;padding-left:25px;position:relative}.timeline-dot{position:absolute;width:13px;height:13px;background:var(--accent);border:3px solid #143f32;left:-7px;top:4px;border-radius:50%}.edu-label{font-size:11px;color:var(--accent);letter-spacing:2px;font-weight:700}.education-item h2{font-size:30px;margin:10px 0}.education-item p{color:#bac6d8;margin:5px 0}.education-item .edu-detail{color:#8898b2;font-size:14px;margin-top:16px}.contact-section{background:radial-gradient(ellipse at 50% 95%,#174b43,#0e1c2a 60%,#0c1422);text-align:center;border-top:1px solid var(--line)}.contact-inner h2{font-size:clamp(45px,6vw,77px);margin:24px 0}.contact-inner p{color:#bdc9d7;margin-bottom:28px}.contact-cta{margin:auto}.socials{display:flex;justify-content:center;gap:26px;margin-top:47px;font-size:13px;font-weight:700}.socials a:hover{color:var(--accent)}.footer{display:flex;justify-content:space-between;gap:20px;align-items:center;flex-wrap:wrap;padding:28px 0;color:#8b9ab1;font-size:11px}.footer a:hover{color:var(--accent)}:focus-visible{outline:2px solid var(--accent);outline-offset:4px}@media(max-width:900px){.hero{grid-template-columns:1fr;padding-top:65px}.hero-art{grid-row:1;min-height:350px}.portrait-frame{height:315px;width:260px}.orbit-a{width:330px;height:330px}.orbit-b{width:350px;height:240px}.floating-label{left:10%;bottom:10px}.about-layout,.skills-layout{grid-template-columns:1fr;gap:23px}.project-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.project-card.featured{grid-column:span 2}.project-count{display:none}}@media(max-width:640px){.container{width:min(100% - 32px,1140px)}.nav{height:66px}.menu-toggle{display:block}.nav-links{position:absolute;top:65px;left:0;right:0;background:#101a2b;padding:20px 25px;display:none;flex-direction:column;align-items:stretch;gap:15px;border-bottom:1px solid var(--line)}.nav-links.open{display:flex}.nav-links .nav-contact{width:max-content}.hero{gap:18px;padding-top:45px;padding-bottom:70px}.hero-art{min-height:290px}.portrait-frame{width:220px;height:270px}.orbit-a{width:275px;height:275px}.orbit-b{width:280px;height:200px}.floating-label{font-size:13px;padding:10px 13px}.hero h1{font-size:46px;letter-spacing:-2.5px}.hero-description{font-size:14px}.hero-meta{gap:15px;font-size:10px}.section{padding-top:75px;padding-bottom:75px}.section-title-row{align-items:start}.project-grid{grid-template-columns:1fr}.project-card.featured{grid-column:auto;display:block}.project-card.featured .project-visual{height:225px;min-height:0}.project-card.featured .project-content{padding:23px}.project-card .project-visual{height:205px}.visual-big{font-size:95px}.visual-big span{font-size:48px}.footer{flex-direction:column;align-items:flex-start}.socials{gap:20px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{transition:none!important;animation:none!important}}
+
+
+/* Portfolio V2.1 - minimal, responsive hero */
+.glow-one { opacity: .12; }
+.glow-two { opacity: .10; }
+.hero {
+  min-height: 560px;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 320px);
+  gap: clamp(32px, 6vw, 76px);
+  padding-top: 58px;
+  padding-bottom: 72px;
+}
+.hero h1 {
+  font-size: clamp(42px, 4.7vw, 66px);
+  letter-spacing: -2.2px;
+}
+.hero-art {
+  min-height: 0;
+  padding: 14px 0;
+}
+.portrait-frame {
+  width: 220px;
+  height: 264px;
+  max-width: 100%;
+  border: 1px solid #ffffff24;
+  border-radius: 22px;
+  background: #151e2c;
+  box-shadow: 0 12px 30px #0003;
+  transition: border-color .25s ease, box-shadow .25s ease;
+}
+.portrait-frame img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center 75%;
+}
+.portrait-frame:hover {
+  border-color: #ffffff40;
+  box-shadow: 0 16px 36px #0004;
+}
+.portrait-frame.portrait-fallback .fallback-initials { font-size: 70px; }
+.floating-label, .orbit { display: none; }
+.hero-meta { margin-top: 30px; }
+@media (max-width: 900px) {
+  .hero {
+    min-height: 0;
+    grid-template-columns: minmax(0, 1fr) minmax(0, 190px);
+    gap: 24px;
+    padding-top: 48px;
+    padding-bottom: 64px;
+  }
+  .hero-art { grid-row: auto; }
+  .portrait-frame { width: 170px; height: 204px; border-radius: 18px; }
+  .hero h1 { font-size: clamp(36px, 5.5vw, 52px); }
+}
+@media (max-width: 640px) {
+  .hero {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 22px;
+    padding-top: 28px;
+    padding-bottom: 50px;
+  }
+  .hero-art { grid-row: 1; justify-items: start; padding: 0; }
+  .portrait-frame { width: 128px; height: 154px; border-radius: 16px; }
+  .portrait-frame.portrait-fallback .fallback-initials { font-size: 42px; }
+  .hero h1 { font-size: clamp(36px, 9vw, 48px); letter-spacing: -1.8px; }
+  .hero-overline { margin-top: 16px; }
+  .hero-meta { margin-top: 24px; }
+}
+
+/* V2.2 - circular portrait, quiet motion and accessible project links */
+.hero-art { padding: 12px; }
+.portrait-frame {
+  width: 196px;
+  height: auto;
+  aspect-ratio: 1 / 1;
+  border-radius: 50%;
+  border: 1px solid #91b4aa55;
+  box-shadow: 0 0 0 7px #77efba08, 0 14px 36px #0003;
+  background: #151e2c;
+  isolation: isolate;
+}
+.portrait-frame img { object-position: center 48%; }
+.portrait-frame:hover { box-shadow: 0 0 0 7px #77efba12, 0 15px 40px #0004; }
+.portrait-frame.portrait-fallback .fallback-initials { font-size: 56px; }
+.scroll-progress { position: absolute; left: 0; right: 0; bottom: -1px; height: 2px; pointer-events: none; }
+.scroll-progress span { display: block; height: 100%; background: var(--accent); transform: scaleX(0); transform-origin: left center; opacity: .78; }
+.nav-links a.is-current { color: var(--accent); }
+.nav-links .nav-contact.is-current { border-color: var(--accent); }
+.project-actions { display: flex; flex-wrap: wrap; align-items: center; gap: 9px 13px; margin-top: auto; }
+.demo-link { display: inline-flex; align-items: center; padding: 9px 13px; border-radius: 7px; border: 1px solid #77efba55; background: #77efba12; color: var(--accent); font-size: 12px; font-weight: 700; transition: background .2s ease, border-color .2s ease, transform .2s ease; }
+.demo-link:hover { background: #77efba22; border-color: var(--accent); transform: translateY(-2px); }
+.project-actions .project-link { color: #b6c5da; padding: 7px 0; }
+.project-actions .project-link:hover { color: var(--accent); }
+.project-details { width: 100%; margin-top: 12px; border-top: 1px solid #ffffff10; padding-top: 11px; }
+.project-details summary { color: var(--accent); font-size: 12px; font-weight: 700; cursor: pointer; width: fit-content; }
+.project-details p { margin: 9px 0 0; font-size: 12px; }
+.demo-note { color: #9daac3; font-size: 11px; margin-top: 9px; }
+/* The default is visible, so content remains readable without JavaScript. */
+.reveal-ready { transition: opacity .58s ease, transform .58s cubic-bezier(.22,1,.36,1), border-color .2s ease; }
+.reveal-ready:not(.is-visible) { opacity: 0; transform: translateY(16px); }
+.reveal-ready:not(.is-visible):focus-within { opacity: 1; transform: none; }
+.hero-copy { animation: hero-enter .62s cubic-bezier(.22,1,.36,1) both; }
+.hero-art { animation: hero-enter .7s .06s cubic-bezier(.22,1,.36,1) both; }
+@keyframes hero-enter { from { opacity: 0; transform: translateY(12px); } to { opacity: 1; transform: translateY(0); } }
+@media (max-width:900px) {
+  .portrait-frame { width: 148px; height: auto; border-radius: 50%; }
+  .portrait-frame.portrait-fallback .fallback-initials { font-size: 44px; }
+}
+@media (max-width:640px) {
+  .hero-art { padding: 5px 0; }
+  .portrait-frame { width: 116px; height: auto; border-radius: 50%; }
+  .portrait-frame.portrait-fallback .fallback-initials { font-size: 38px; }
+}
+@media (prefers-reduced-motion:reduce) {
+  .reveal-ready:not(.is-visible) { opacity: 1; transform: none; }
+  .hero-copy,.hero-art { animation: none; }
+  .demo-link:hover { transform: none; }
+}
+/* Keep decorative glow inside the viewport and preserve sticky navigation. */
+html, body { overflow-x: clip; }
+.glow-one { right: 0; width: min(440px, 70vw); height: min(440px, 70vw); }
+.glow-two { left: 0; width: min(300px, 60vw); height: min(300px, 60vw); }
+
+/* V2.3 - explicit equal portrait dimensions */
+.portrait-frame { width:196px; height:196px; aspect-ratio:1; border-radius:50%; }
+@media(max-width:900px){.portrait-frame{width:148px;height:148px;}}
+@media(max-width:640px){.portrait-frame{width:116px;height:116px;}}
+.version-mark { color:#8b9ab1; font-size:11px; white-space:nowrap; }
+</style>
+
+<meta content="2.3" name="portfolio-version"/></head>
 <body>
-  <a href="#main" class="skip-link">Lewati navigasi</a>
-  <div class="glow glow-one" aria-hidden="true"></div><div class="glow glow-two" aria-hidden="true"></div>
-  <header class="site-header" id="home">
-    <nav class="nav container" aria-label="Navigasi utama">
-      <a class="brand" href="#home"><span class="brand-mark">A<span>.</span></span><span>ABY / DEV</span></a>
-      <button class="menu-toggle" aria-controls="nav-links" aria-expanded="false" aria-label="Buka menu">☰</button>
-      <div class="nav-links" id="nav-links"><a href="#tentang">Tentang</a><a href="#projects">Proyek</a><a href="#skills">Skill</a><a href="#pendidikan">Pendidikan</a><a class="nav-contact" href="#kontak">Kontak ↗</a></div>
-    </nav>
-  </header>
-  <main id="main">
-    <section class="hero container" aria-labelledby="hero-title">
-      <div class="hero-copy"><div class="eyebrow"><span class="status-dot"></span> OPEN TO LEARNING & COLLABORATION</div>
-        <p class="hero-overline">Halo, gw Aby 👋</p><h1 id="hero-title">Building ideas<br>into <em>real projects.</em></h1>
-        <p class="hero-description">Aby Januarta Nurdianto — mahasiswa S1 Teknologi Informasi di Universitas Amikom Surakarta. Mengeksplorasi <strong>web development, aplikasi Flutter, Python, dan AI</strong> melalui proyek nyata.</p>
-        <div class="hero-actions"><a class="btn btn-primary" href="#projects">Jelajahi proyek <span>↗</span></a><a class="btn btn-ghost" href="https://github.com/januartan" target="_blank" rel="noopener noreferrer">GitHub ↗</a></div>
-        <div class="hero-meta"><span><strong>06</strong> proyek ditampilkan</span><span class="line-divider"></span><span><strong>04</strong> area eksplorasi</span></div>
-      </div>
-      <div class="hero-art"><div class="portrait-frame"><img src="https://januartan.github.io/portofolio-aby/foto.png" alt="Foto Aby Januarta" loading="eager" onerror="this.style.display='none';this.parentElement.classList.add('portrait-fallback')"><span class="fallback-initials" aria-hidden="true">AJ.</span></div><div class="floating-label">&lt;code /&gt; <span>create • learn • build</span></div><div class="orbit orbit-a"></div><div class="orbit orbit-b"></div></div>
-    </section>
-    <section id="tentang" class="section container about-section"><div class="section-kicker">01 / ABOUT ME</div><div class="about-layout"><h2>Curiosity drives me.<br><span>Projects push me forward.</span></h2><div class="about-text"><p>Gw mahasiswa Teknologi Informasi yang tertarik mengubah ide jadi aplikasi yang bisa dicoba. Mulai dari landing page dan aplikasi kasir, sampai proyek Flutter, sistem ticketing, dan eksplorasi pengolahan video berbasis AI.</p><p>Di setiap proyek, gw fokus belajar dari proses: merancang tampilan, menyusun logika, debugging, dan memahami bagaimana teknologi menyelesaikan kebutuhan pengguna.</p><div class="mini-tags"><span>📍 Surakarta, Indonesia</span><span>🎓 Universitas Amikom Surakarta</span></div></div></div></section>
-    <section id="projects" class="section projects-section"><div class="container"><div class="section-kicker">02 / SELECTED WORKS</div><div class="section-title-row"><div><h2>Proyek yang <span>gw bangun.</span></h2><p class="section-intro">Kumpulan eksplorasi dari web dasar hingga aplikasi dan AI. Proyek yang belum dipublikasikan diberi status sesuai tahapnya.</p></div><span class="project-count">06 PROJECTS</span></div><div class="filter-row" aria-label="Filter proyek"><button class="filter active" data-filter="all" aria-pressed="true">Semua</button><button class="filter" data-filter="ai" aria-pressed="false">AI / Python</button><button class="filter" data-filter="web" aria-pressed="false">Web</button><button class="filter" data-filter="mobile" aria-pressed="false">Mobile</button></div>
-    <div class="project-grid">
-      <article class="project-card featured" data-category="ai"><div class="project-visual visual-ai"><span class="visual-caption">FEATURED / IN DEVELOPMENT</span><div class="visual-big">AI<span>✦</span></div><div class="visual-bottom">TRANSCRIBE → FIND → CLIP</div></div><div class="project-content"><div class="project-head"><span class="tag">AI + VIDEO</span><span class="project-status">Dalam pengembangan</span></div><h3>AI Clip Studio</h3><p>Eksplorasi aplikasi lokal untuk memproses video dan transkripsi berbasis AI. Mengintegrasikan Python, web server, pengenalan ucapan, dan pengolahan video.</p><div class="tech-stack"><span>Python</span><span>Flask</span><span>Faster-Whisper</span><span>OpenCV</span><span>FFmpeg</span><span>yt-dlp</span></div><span class="muted-link">Source code belum dipublikasikan</span></div></article>
-      <article class="project-card" data-category="mobile"><div class="project-visual visual-green"><span class="visual-caption">MOBILE APPLICATION</span><div class="visual-icon">♻</div><div class="visual-bottom">FLUTTER / DART</div></div><div class="project-content"><div class="project-head"><span class="tag">MOBILE</span><span class="project-status neutral">Repository publik</span></div><h3>Bank Sampah</h3><p>Proyek aplikasi Bank Sampah yang dibangun menggunakan Flutter dan Dart. Bagian dari eksplorasi pengembangan aplikasi lintas platform.</p><div class="tech-stack"><span>Flutter</span><span>Dart</span></div><a class="project-link" href="https://github.com/januartan/bank-sampah" target="_blank" rel="noopener noreferrer">Lihat source code ↗</a></div></article>
-      <article class="project-card" data-category="web"><div class="project-visual visual-purple"><span class="visual-caption">WEB APPLICATION</span><div class="visual-icon">✦</div><div class="visual-bottom">HARTUTIX / TICKETING</div></div><div class="project-content"><div class="project-head"><span class="tag">PYTHON / WEB</span><span class="project-status neutral">Repository publik</span></div><h3>Ticket Hartutix</h3><p>Proyek aplikasi ticketing berbasis Python dengan struktur template HTML dan aset statis. Detail fitur dapat ditelusuri dari repository.</p><div class="tech-stack"><span>Python</span><span>HTML Templates</span><span>CSS</span></div><a class="project-link" href="https://github.com/januartan/ticket-hartutix" target="_blank" rel="noopener noreferrer">Lihat source code ↗</a></div></article>
-      <article class="project-card" data-category="web"><div class="project-visual visual-blue"><span class="visual-caption">WEB PORTFOLIO</span><div class="visual-icon">&lt;/&gt;</div><div class="visual-bottom">PERSONAL BRAND / WEB</div></div><div class="project-content"><div class="project-head"><span class="tag">WEB</span><span class="project-status neutral">Live</span></div><h3>Website Portofolio</h3><p>Website personal untuk mengenalkan profil, skill, pendidikan, dan dokumentasi proyek. Dibangun sebagai latihan dan identitas digital.</p><div class="tech-stack"><span>HTML</span><span>CSS</span><span>JavaScript</span></div><a class="project-link" href="https://github.com/januartan/portofolio-aby" target="_blank" rel="noopener noreferrer">Lihat repository ↗</a></div></article>
-      <article class="project-card" data-category="web"><div class="project-visual visual-amber"><span class="visual-caption">LANDING PAGE</span><div class="visual-icon">☕</div><div class="visual-bottom">COFFEE / DESIGN</div></div><div class="project-content"><div class="project-head"><span class="tag">WEB</span><span class="project-status neutral">Latihan</span></div><h3>Coffee Landing Page</h3><p>Latihan membangun landing page bertema kopi dengan fokus pada tata letak dan tampilan yang nyaman dibaca di berbagai perangkat.</p><div class="tech-stack"><span>HTML</span><span>CSS</span></div><a class="project-link" href="https://github.com/januartan/portofolio-aby/tree/main/coffe-landing-page" target="_blank" rel="noopener noreferrer">Lihat source code ↗</a></div></article>
-      <article class="project-card" data-category="web"><div class="project-visual visual-pink"><span class="visual-caption">WEB APPLICATION</span><div class="visual-icon">▦</div><div class="visual-bottom">CASHIER / PRACTICE</div></div><div class="project-content"><div class="project-head"><span class="tag">WEB APP</span><span class="project-status neutral">Latihan</span></div><h3>Aplikasi Kasir</h3><p>Proyek latihan pengolahan input dan informasi transaksi dalam antarmuka sederhana menggunakan teknologi web dasar.</p><div class="tech-stack"><span>HTML</span><span>CSS</span><span>JavaScript</span></div><a class="project-link" href="https://github.com/januartan/portofolio-aby/tree/main/aplikasi-kasir" target="_blank" rel="noopener noreferrer">Lihat source code ↗</a></div></article>
-    </div></div></section>
-    <section id="skills" class="section container"><div class="section-kicker">03 / TOOLKIT</div><div class="skills-layout"><div><h2>Tools & teknologi<br><span>yang gw eksplorasi.</span></h2><p class="section-intro">Teknologi yang digunakan dalam proyek, serta hal yang masih terus dipelajari. Bukan klaim keahlian tingkat mahir.</p></div><div class="skill-groups"><div class="skill-group"><h3>Frontend</h3><div class="skill-tags"><span>HTML5</span><span>CSS3</span><span>JavaScript</span><span>Responsive Design</span></div></div><div class="skill-group"><h3>Programming & App</h3><div class="skill-tags"><span>Python</span><span>Flask</span><span>Flutter</span><span>Dart</span></div></div><div class="skill-group"><h3>AI, Video & Tools</h3><div class="skill-tags"><span>Faster-Whisper</span><span>OpenCV</span><span>FFmpeg</span><span>Git / GitHub</span></div></div></div></div></section>
-    <section id="pendidikan" class="section container education"><div class="section-kicker">04 / JOURNEY</div><div class="education-item"><div class="timeline-dot"></div><div><span class="edu-label">PENDIDIKAN</span><h2>Universitas Amikom Surakarta</h2><p>S1 Teknologi Informasi · Mahasiswa aktif</p><p class="edu-detail">Mempelajari fondasi teknologi informasi, pemrograman, pengembangan aplikasi, dan kerja proyek.</p></div></div></section>
-    <section id="kontak" class="section contact-section"><div class="container contact-inner"><div class="section-kicker">05 / LET'S CONNECT</div><h2>Punya ide seru?<br><em>Yuk, ngobrol.</em></h2><p>Terbuka untuk diskusi teknologi, kolaborasi proyek, dan kesempatan belajar.</p><a class="btn btn-primary contact-cta" href="mailto:abyjanuarta333@gmail.com">Kirim email ↗</a><div class="socials"><a href="https://github.com/januartan" target="_blank" rel="noopener noreferrer">GitHub ↗</a><a href="https://www.linkedin.com/in/aby-januarta-946635398" target="_blank" rel="noopener noreferrer">LinkedIn ↗</a><a href="mailto:abyjanuarta333@gmail.com">Email ↗</a></div></div></section>
-  </main><footer class="footer container"><span>© <span id="year">2026</span> Aby Januarta Nurdianto</span><span>Designed with curiosity. Built to keep learning.</span><a href="#home">Back to top ↑</a></footer>
-</body>
+<a class="skip-link" href="#main">Lewati navigasi</a>
+<div aria-hidden="true" class="glow glow-one"></div><div aria-hidden="true" class="glow glow-two"></div>
+<header class="site-header" id="home">
+<nav aria-label="Navigasi utama" class="nav container">
+<a class="brand" href="#home"><span class="brand-mark">A<span>.</span></span><span>ABY / DEV</span></a>
+<button aria-controls="nav-links" aria-expanded="false" aria-label="Buka menu" class="menu-toggle">☰</button>
+<div class="nav-links" id="nav-links"><a href="#tentang">Tentang</a><a href="#projects">Proyek</a><a href="#skills">Skill</a><a href="#pendidikan">Pendidikan</a><a class="nav-contact" href="#kontak">Kontak ↗</a></div>
+</nav>
+<div aria-hidden="true" class="scroll-progress"><span></span></div></header>
+<main id="main">
+<section aria-labelledby="hero-title" class="hero container">
+<div class="hero-copy"><div class="eyebrow"><span class="status-dot"></span> OPEN TO LEARNING &amp; COLLABORATION</div>
+<p class="hero-overline">Halo, gw Aby 👋</p><h1 id="hero-title">Building ideas<br/>into <em>real projects.</em></h1>
+<p class="hero-description">Aby Januarta Nurdianto — mahasiswa S1 Teknologi Informasi di Universitas Amikom Surakarta. Mengeksplorasi <strong>web development, aplikasi Flutter, Python, dan AI</strong> melalui proyek nyata.</p>
+<div class="hero-actions"><a class="btn btn-primary" href="#projects">Jelajahi proyek <span>↗</span></a><a class="btn btn-ghost" href="https://github.com/januartan" rel="noopener noreferrer" target="_blank">GitHub ↗</a></div>
+<div class="hero-meta"><span><strong>06</strong> proyek ditampilkan</span><span class="line-divider"></span><span><strong>04</strong> area eksplorasi</span></div>
+</div>
+<div class="hero-art"><div class="portrait-frame"><img alt="Foto Aby Januarta" loading="eager" onerror="this.style.display='none';this.parentElement.classList.add('portrait-fallback')" src="foto.png"/><span aria-hidden="true" class="fallback-initials">AJ.</span></div></div>
+</section>
+<section class="section container about-section" id="tentang"><div class="section-kicker">01 / ABOUT ME</div><div class="about-layout"><h2>Curiosity drives me.<br/><span>Projects push me forward.</span></h2><div class="about-text"><p>Gw mahasiswa Teknologi Informasi yang tertarik mengubah ide jadi aplikasi yang bisa dicoba. Mulai dari landing page dan aplikasi kasir, sampai proyek Flutter, sistem ticketing, dan eksplorasi pengolahan video berbasis AI.</p><p>Di setiap proyek, gw fokus belajar dari proses: merancang tampilan, menyusun logika, debugging, dan memahami bagaimana teknologi menyelesaikan kebutuhan pengguna.</p><div class="mini-tags"><span>📍 Surakarta, Indonesia</span><span>🎓 Universitas Amikom Surakarta</span></div></div></div></section>
+<section class="section projects-section" id="projects"><div class="container"><div class="section-kicker">02 / SELECTED WORKS</div><div class="section-title-row"><div><h2>Proyek yang <span>gw bangun.</span></h2><p class="section-intro">Kumpulan eksplorasi dari web dasar hingga aplikasi dan AI. Proyek yang belum dipublikasikan diberi status sesuai tahapnya.</p></div><span class="project-count">06 PROJECTS</span></div><div aria-label="Filter proyek" class="filter-row"><button aria-pressed="true" class="filter active" data-filter="all">Semua</button><button aria-pressed="false" class="filter" data-filter="ai">AI / Python</button><button aria-pressed="false" class="filter" data-filter="web">Web</button><button aria-pressed="false" class="filter" data-filter="mobile">Mobile</button></div>
+<div class="project-grid">
+<article class="project-card featured" data-category="ai"><div class="project-visual visual-ai"><span class="visual-caption">FEATURED / IN DEVELOPMENT</span><div class="visual-big">AI<span>✦</span></div><div class="visual-bottom">TRANSCRIBE → FIND → CLIP</div></div><div class="project-content"><div class="project-head"><span class="tag">AI + VIDEO</span><span class="project-status">Dalam pengembangan</span></div><h3>Arta Clip Studio</h3><p>Eksplorasi aplikasi lokal untuk memproses video dan transkripsi berbasis AI. Mengintegrasikan Python, web server, pengenalan ucapan, dan pengolahan video.</p><div class="tech-stack"><span>Python</span><span>Flask</span><span>Faster-Whisper</span><span>OpenCV</span><span>FFmpeg</span><span>yt-dlp</span></div><details class="project-details"><summary>Lihat detail proyek</summary><p>Aplikasi pengolahan video lokal yang sedang dikembangkan. Fokusnya adalah transkripsi dan pembuatan klip video menggunakan AI. Demo publik dan source code belum tersedia.</p></details><span class="demo-note">Demo online belum tersedia</span></div></article>
+<article class="project-card" data-category="mobile"><div class="project-visual visual-green"><span class="visual-caption">MOBILE APPLICATION</span><div class="visual-icon">♻</div><div class="visual-bottom">FLUTTER / DART</div></div><div class="project-content"><div class="project-head"><span class="tag">MOBILE</span><span class="project-status neutral">Repository publik</span></div><h3>Bank Sampah</h3><p>Proyek aplikasi Bank Sampah yang dibangun menggunakan Flutter dan Dart. Bagian dari eksplorasi pengembangan aplikasi lintas platform.</p><div class="tech-stack"><span>Flutter</span><span>Dart</span></div><div class="project-actions"><a class="project-link" href="https://github.com/januartan/bank-sampah" rel="noopener noreferrer" target="_blank">Source code ↗</a></div><details class="project-details"><summary>Lihat detail proyek</summary><p>Proyek Flutter/Dart dengan source code untuk pengembangan aplikasi. Untuk mencoba versi web, aplikasi Flutter perlu dibangun dan dipublikasikan terlebih dahulu. Demo publik belum terverifikasi.</p></details><span class="demo-note">Demo online belum terverifikasi</span></div></article>
+<article class="project-card" data-category="web"><div class="project-visual visual-purple"><span class="visual-caption">WEB APPLICATION</span><div class="visual-icon">✦</div><div class="visual-bottom">HARTUTIX / TICKETING</div></div><div class="project-content"><div class="project-head"><span class="tag">PYTHON / WEB</span><span class="project-status neutral">Repository publik</span></div><h3>Ticket Hartutix</h3><p>Proyek aplikasi ticketing berbasis Python dengan struktur template HTML dan aset statis. Detail fitur dapat ditelusuri dari repository.</p><div class="tech-stack"><span>Python</span><span>HTML Templates</span><span>CSS</span></div><div class="project-actions"><a class="project-link" href="https://github.com/januartan/ticket-hartutix" rel="noopener noreferrer" target="_blank">Source code ↗</a></div><details class="project-details"><summary>Lihat detail proyek</summary><p>Proyek ticketing dengan backend Python, template HTML, dan aset statis. Aplikasi asli memerlukan server Python yang berjalan. Demo publik belum terverifikasi.</p></details><span class="demo-note">Demo online belum terverifikasi</span></div></article>
+<article class="project-card" data-category="web"><div class="project-visual visual-blue"><span class="visual-caption">WEB PORTFOLIO</span><div class="visual-icon">&lt;/&gt;</div><div class="visual-bottom">PERSONAL BRAND / WEB</div></div><div class="project-content"><div class="project-head"><span class="tag">WEB</span><span class="project-status neutral">Live</span></div><h3>Website Portofolio</h3><p>Website personal untuk mengenalkan profil, skill, pendidikan, dan dokumentasi proyek. Dibangun sebagai latihan dan identitas digital.</p><div class="tech-stack"><span>HTML</span><span>CSS</span><span>JavaScript</span></div><div class="project-actions"><a aria-label="Buka website Website Portofolio (tab baru)" class="demo-link" href="https://januartan.github.io/portofolio-aby/" rel="noopener noreferrer" target="_blank">Buka website ↗</a><a class="project-link" href="https://github.com/januartan/portofolio-aby" rel="noopener noreferrer" target="_blank">Source code ↗</a></div></div></article>
+<article class="project-card" data-category="web"><div class="project-visual visual-amber"><span class="visual-caption">LANDING PAGE</span><div class="visual-icon">☕</div><div class="visual-bottom">COFFEE / DESIGN</div></div><div class="project-content"><div class="project-head"><span class="tag">WEB</span><span class="project-status neutral">Latihan</span></div><h3>Coffee Landing Page</h3><p>Landing page Arabica Coffee dengan daftar menu, harga, informasi kedai, dan tautan pemesanan. Coba langsung lewat demo.</p><div class="tech-stack"><span>HTML</span><span>CSS</span></div><div class="project-actions"><a aria-label="Lihat demo Coffee Landing Page (tab baru)" class="demo-link" href="https://januartan.github.io/portofolio-aby/coffe-landing-page/" rel="noopener noreferrer" target="_blank">Lihat demo ↗</a><a class="project-link" href="https://github.com/januartan/portofolio-aby/tree/main/coffe-landing-page" rel="noopener noreferrer" target="_blank">Source code ↗</a></div></div></article>
+<article class="project-card" data-category="web"><div class="project-visual visual-pink"><span class="visual-caption">WEB APPLICATION</span><div class="visual-icon">▦</div><div class="visual-bottom">CASHIER / PRACTICE</div></div><div class="project-content"><div class="project-head"><span class="tag">WEB APP</span><span class="project-status neutral">Latihan</span></div><h3>Aplikasi Kasir</h3><p>Aplikasi kasir sederhana bertema Jaket Store untuk latihan pengolahan data transaksi menggunakan HTML, CSS, dan JavaScript. Demo dapat dibuka langsung.</p><div class="tech-stack"><span>HTML</span><span>CSS</span><span>JavaScript</span></div><div class="project-actions"><a aria-label="Lihat demo Aplikasi Kasir (tab baru)" class="demo-link" href="https://januartan.github.io/portofolio-aby/aplikasi-kasir/index.html" rel="noopener noreferrer" target="_blank">Lihat demo ↗</a><a class="project-link" href="https://github.com/januartan/portofolio-aby/tree/main/aplikasi-kasir" rel="noopener noreferrer" target="_blank">Source code ↗</a></div></div></article>
+</div></div></section>
+<section class="section container" id="skills"><div class="section-kicker">03 / TOOLKIT</div><div class="skills-layout"><div><h2>Tools &amp; teknologi<br/><span>yang gw eksplorasi.</span></h2><p class="section-intro">Teknologi yang digunakan dalam proyek, serta hal yang masih terus dipelajari. Bukan klaim keahlian tingkat mahir.</p></div><div class="skill-groups"><div class="skill-group"><h3>Frontend</h3><div class="skill-tags"><span>HTML5</span><span>CSS3</span><span>JavaScript</span><span>Responsive Design</span></div></div><div class="skill-group"><h3>Programming &amp; App</h3><div class="skill-tags"><span>Python</span><span>Flask</span><span>Flutter</span><span>Dart</span></div></div><div class="skill-group"><h3>AI, Video &amp; Tools</h3><div class="skill-tags"><span>Faster-Whisper</span><span>OpenCV</span><span>FFmpeg</span><span>Git / GitHub</span></div></div></div></div></section>
+<section class="section container education" id="pendidikan"><div class="section-kicker">04 / JOURNEY</div><div class="education-item"><div class="timeline-dot"></div><div><span class="edu-label">PENDIDIKAN</span><h2>Universitas Amikom Surakarta</h2><p>S1 Teknologi Informasi · Mahasiswa aktif</p><p class="edu-detail">Mempelajari fondasi teknologi informasi, pemrograman, pengembangan aplikasi, dan kerja proyek.</p></div></div></section>
+<section class="section contact-section" id="kontak"><div class="container contact-inner"><div class="section-kicker">05 / LET'S CONNECT</div><h2>Punya ide seru?<br/><em>Yuk, ngobrol.</em></h2><p>Terbuka untuk diskusi teknologi, kolaborasi proyek, dan kesempatan belajar.</p><a class="btn btn-primary contact-cta" href="mailto:abyjanuarta333@gmail.com">Kirim email ↗</a><div class="socials"><a href="https://github.com/januartan" rel="noopener noreferrer" target="_blank">GitHub ↗</a><a href="https://www.linkedin.com/in/aby-januarta-946635398" rel="noopener noreferrer" target="_blank">LinkedIn ↗</a><a href="mailto:abyjanuarta333@gmail.com">Email ↗</a></div></div></section>
+</main><footer class="footer container"><span>© <span id="year">2026</span> Aby Januarta Nurdianto</span><span>Designed with curiosity. Built to keep learning.</span><a href="#home">Back to top ↑</a><span class="version-mark">V2.3</span></footer>
+<script>'use strict';
+const filters = [...document.querySelectorAll('[data-filter]')];
+const projects = [...document.querySelectorAll('[data-category]')];
+const reducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)');
+const revealTargets = [...document.querySelectorAll('.section-kicker, .about-layout > *, .section-title-row, .filter-row, .project-card, .skills-layout > *, .education-item, .contact-inner > :not(.section-kicker), .footer')];
+let revealObserver = null;
+
+function showElement(el) {
+  el.classList.add('is-visible');
+  if (revealObserver) revealObserver.unobserve(el);
+}
+
+if ('IntersectionObserver' in window && !reducedMotion.matches) {
+  revealObserver = new IntersectionObserver(entries => {
+    entries.forEach(entry => { if (entry.isIntersecting) showElement(entry.target); });
+  }, { threshold: 0.07 });
+  revealTargets.forEach(el => {
+    el.classList.add('reveal-ready');
+    if (el.getBoundingClientRect().top < window.innerHeight) showElement(el);
+    else revealObserver.observe(el);
+    el.addEventListener('focusin', () => showElement(el));
+  });
+}
+
+filters.forEach(button => button.addEventListener('click', () => {
+  const category = button.dataset.filter;
+  filters.forEach(filter => {
+    const active = filter === button;
+    filter.classList.toggle('active', active);
+    filter.setAttribute('aria-pressed', String(active));
+  });
+  projects.forEach(project => {
+    project.hidden = category !== 'all' && project.dataset.category !== category;
+    if (!project.hidden && project.getBoundingClientRect().top < window.innerHeight) showElement(project);
+  });
+  scheduleUpdate();
+}));
+
+const menuButton = document.querySelector('.menu-toggle');
+const menuLinks = document.querySelector('.nav-links');
+function closeMenu() {
+  menuLinks.classList.remove('open');
+  menuButton.setAttribute('aria-expanded','false');
+  menuButton.setAttribute('aria-label','Buka menu');
+}
+if (menuButton && menuLinks) {
+  menuButton.addEventListener('click', () => {
+    const open = menuLinks.classList.toggle('open');
+    menuButton.setAttribute('aria-expanded', String(open));
+    menuButton.setAttribute('aria-label', open ? 'Tutup menu' : 'Buka menu');
+  });
+  menuLinks.querySelectorAll('a').forEach(link => link.addEventListener('click', closeMenu));
+  document.addEventListener('keydown', event => {
+    if (event.key === 'Escape' && menuLinks.classList.contains('open')) {
+      closeMenu(); menuButton.focus();
+    }
+  });
+}
+
+const progress = document.querySelector('.scroll-progress span');
+const navItems = [...document.querySelectorAll('.nav-links a[href^="#"]')].map(link => ({ link, section: document.getElementById(link.getAttribute('href').slice(1)) })).filter(item => item.section);
+let pendingFrame = false;
+function updateScroll() {
+  pendingFrame = false;
+  const max = Math.max(1, document.documentElement.scrollHeight - window.innerHeight);
+  const fraction = Math.min(1, Math.max(0, window.scrollY / max));
+  if (progress) progress.style.transform = `scaleX(${fraction})`;
+  const line = Math.min(window.innerHeight * .4, 220);
+  let active = null;
+  navItems.forEach(item => { if (item.section.getBoundingClientRect().top <= line) active = item; });
+  if (fraction > .995) active = navItems[navItems.length - 1] || active;
+  navItems.forEach(item => {
+    const selected = item === active;
+    item.link.classList.toggle('is-current', selected);
+    if (selected) item.link.setAttribute('aria-current','location');
+    else item.link.removeAttribute('aria-current');
+  });
+}
+function scheduleUpdate() {
+  if (!pendingFrame) { pendingFrame = true; window.requestAnimationFrame(updateScroll); }
+}
+window.addEventListener('scroll', scheduleUpdate, {passive:true});
+window.addEventListener('resize', scheduleUpdate, {passive:true});
+document.querySelectorAll('.project-details').forEach(detail => detail.addEventListener('toggle', scheduleUpdate));
+window.addEventListener('load', scheduleUpdate, {once:true});
+if (reducedMotion.addEventListener) reducedMotion.addEventListener('change', () => {
+  if (reducedMotion.matches) revealTargets.forEach(showElement);
+});
+scheduleUpdate();
+const year = document.querySelector('#year');
+if (year) year.textContent = new Date().getFullYear();
+</script></body>
 </html>
